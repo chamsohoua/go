@@ -1,0 +1,16 @@
+{
+    "mainnet": [
+        {
+            "id": "NodeID-A6onFGyJjA37EZ7kYHANMR1PFRT8NmXrF",
+            "ip": "105.103.226.171:9651"
+        },
+        {
+            "id": "NodeID-6SwnPJLH8cWfrJ162JjZekbmzaFpjPcf",
+            "ip": "13.124.187.98:9651"
+        },
+        {
+            "id": "NodeID-GSgaA47umS1px2ohVjodW9621Ks63xDxD",
+            "ip": ":9651"
+        }
+    ]
+}
